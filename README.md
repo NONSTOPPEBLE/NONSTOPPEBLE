@@ -5,7 +5,7 @@
 **Full-Stack Web Developer · CLI & Systems Tooling · Open-Source Contributor**
 
 [![GitHub](https://img.shields.io/badge/GitHub-NONSTOPPEBLE-181717?style=for-the-badge&logo=github)](https://github.com/NONSTOPPEBLE)
-[![Instagram](https://img.shields.io/badge/Instagram-@hackthecode09-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/vatsal.gavitt)
+[![Instagram](https://img.shields.io/badge/Instagram-@vatsal.gavitt-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/vatsal.gavitt)
 
 </div>
 
